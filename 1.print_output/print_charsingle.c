@@ -1,0 +1,7 @@
+#include<stdio.h>
+int main(){
+    char achar = 'A';
+    printf("%c", achar);
+    return 0;
+}
+
