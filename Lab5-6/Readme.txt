@@ -1,0 +1,3 @@
+Aim: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in the code.
+Concepts used: Preprocessor directives (#include, #define), symbolic constants (PI, MAX), function-like macro SQUARE(x), float variable, printf() with format specifiers (%.5f, %d, %.2f), single-line comment that stops a line from running
+Conclusion: The macros were replaced by their values before compilation, and the program calculated the area of a circle using PI and the SQUARE macro. The commented printf() line did not run, which shows that comments are ignored by the compiler.
