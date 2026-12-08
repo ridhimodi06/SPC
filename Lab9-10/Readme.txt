@@ -1,0 +1,3 @@
+Aim: Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+Concepts used: Data types (int, float, char), const keyword for constants, global and local variables, variable scope, naming conventions (DAYS in capitals for a constant), format specifiers (%d, %.1f, %c), printf()
+Conclusion: Variables of different types and a constant were declared, assigned values and printed. A local variable with the same name as a global variable hides the global one inside main(), so x printed 50 before the local x was declared and 10 after it.
