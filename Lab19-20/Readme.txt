@@ -1,0 +1,3 @@
+Aim: Create a program that calculates grades based on marks using if-else and an else-if ladder. Implement a switch-case for displaying grade remarks.
+Concepts used: Input using scanf(), if-else and else-if ladder, relational operator (>=), char variable, switch-case statement, break statement, default case, printf()
+Conclusion: The program calculated the grade from the marks using the else-if ladder and displayed the matching remark using switch-case. The ladder checks the conditions from top to bottom and stops at the first true one, and break stops the switch from running into the next case.
