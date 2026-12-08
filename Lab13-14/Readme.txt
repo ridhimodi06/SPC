@@ -1,0 +1,3 @@
+Aim: Implement a program to perform arithmetic, relational, logical, increment/decrement and bitwise operations. Display the results clearly.
+Concepts used: Arithmetic operators (+, -, *, /, %), relational operators (>, <, ==, !=), logical operators (&&, ||, !), increment and decrement operators (post and pre), bitwise operators (&, |, ^, ~, <<, >>), format specifiers, printf()
+Conclusion: All the operator types were used and their results displayed. Relational and logical operators give 1 for true and 0 for false. Post-increment uses the value first and then increases it, while pre-increment increases it first. The bitwise operators work on the binary form of the numbers.
