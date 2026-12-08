@@ -1,0 +1,3 @@
+Aim: Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+Concepts used: Data types (char, short, int, long, float, double), type modifiers (unsigned, short, long), sizeof() operator, format specifiers (%u, %hd, %ld, %zu), arithmetic operators (+, -, *, /, %), integer division
+Conclusion: The program showed how type modifiers change the range of a data type and how sizeof() gives the memory size of each type. The arithmetic operations worked correctly, and 17 / 5 gave 3 because integer division drops the decimal part.
